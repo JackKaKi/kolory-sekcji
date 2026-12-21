@@ -1,0 +1,17 @@
+{
+  "_opis": "Przykład. Własne ustawienia zapisz w ~/.claude/kolory-sekcji.json (ten sam układ). sekcje: nazwa sekcji paska bocznego (jak w aplikacji) → kolor \"#rrggbb\" albo { \"akcent\": \"#rrggbb\", \"tlo\": \"#rrggbb\", \"mocniej\": 1–2 }. foldery: ścieżka folderu sesji → kolor (sekcja ma pierwszeństwo). odznaki: nazwa sekcji albo ścieżka folderu → ikona w tle: pad, serce, krysztal, ryba, laptop, klodka, slime, dino.",
+  "sekcje": {
+    "Gry": "#5b6ee1",
+    "Studia": { "akcent": "#4c2a92", "mocniej": 2 },
+    "Prywatne": { "akcent": "#d42a3c", "tlo": "#f0e2df" }
+  },
+  "foldery": {
+    "/Users/ja/Projekty/moja-gra": "#2e9e57"
+  },
+  "odznaki": {
+    "Gry": "pad",
+    "Studia": "krysztal",
+    "Prywatne": "serce",
+    "/Users/ja/Projekty/moja-gra": "dino"
+  }
+}

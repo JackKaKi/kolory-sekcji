@@ -1,0 +1,5 @@
+{
+  "name": "kolory-sekcji",
+  "owner": { "name": "JackKaKi" },
+  "plugins": [{ "name": "kolory-sekcji", "source": "./" }]
+}

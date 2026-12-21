@@ -1,0 +1,1 @@
+{ "name": "kolory-sekcji", "version": "0.3.0", "description": "Kolor tła i ikonki sekcji w tle sesji Claude wg sekcji paska bocznego albo folderu (ustawienia w ~/.claude/kolory-sekcji.json); /kolor przełącza ręcznie" }
