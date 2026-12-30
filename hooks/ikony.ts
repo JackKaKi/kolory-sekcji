@@ -8,6 +8,17 @@ function grad(id: string, top: string, bottom: string): string {
   return `<linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${top}"/><stop offset="1" stop-color="${bottom}"/></linearGradient>`
 }
 
+// One crayon, tip up, crossing the middle of the box, tilted by deg.
+function kredka(gradId: string, dark: string, deg: number): string {
+  return `<g transform="rotate(${deg} 50 50)">
+<path d="M42 26 L47 11 C48 8 52 8 53 11 L58 26 Z" fill="${dark}" ${S} stroke-width="4"/>
+<rect x="39" y="25" width="22" height="66" rx="5" fill="url(#${gradId})" ${S} stroke-width="5"/>
+<rect x="39" y="42" width="22" height="30" fill="#fff8e7" ${S} stroke-width="4"/>
+<path d="M44 49 H56 M44 65 H56" stroke="${dark}" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M44 31 V37 M44 77 V85" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+</g>`
+}
+
 export type Icon = { defs: string; body: string; color: string }
 
 export const ICONS: Record<string, Icon> = {
@@ -77,6 +88,13 @@ export const ICONS: Record<string, Icon> = {
 <path d="M45 68 Q50 73 55 68" ${S} stroke-width="3"/>
 <ellipse cx="28" cy="68" rx="5" ry="3" fill="#ff4b8b" fill-opacity="0.7"/><ellipse cx="72" cy="68" rx="5" ry="3" fill="#ff4b8b" fill-opacity="0.7"/>
 <path d="M24 52 C26 42 32 35 39 32" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>`,
+  },
+  kredki: {
+    color: '#b9a3ee',
+    defs: grad('il', '#e9d5ff', '#9b5de5') + grad('im', '#fff3b0', '#f7b801'),
+    body: `${kredka('il', '#6d28d9', -32)}${kredka('im', '#c98a00', 32)}
+<path d="M50 2 L53 9 L60.5 9.5 L55 14.5 L57 22 L50 18 L43 22 L45 14.5 L39.5 9.5 L47 9 Z" fill="#ff7ab8" ${S} stroke-width="3"/>
+<path d="M50 84 V94 M42 88 L37 93 M58 88 L63 93" stroke="#ff7ab8" stroke-width="3.5" stroke-linecap="round"/>`,
   },
   dino: {
     color: '#2e9e57',
