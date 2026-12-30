@@ -96,6 +96,21 @@ export const ICONS: Record<string, Icon> = {
 <path d="M50 2 L53 9 L60.5 9.5 L55 14.5 L57 22 L50 18 L43 22 L45 14.5 L39.5 9.5 L47 9 Z" fill="#ff7ab8" ${S} stroke-width="3"/>
 <path d="M50 84 V94 M42 88 L37 93 M58 88 L63 93" stroke="#ff7ab8" stroke-width="3.5" stroke-linecap="round"/>`,
   },
+  popcorn: {
+    color: '#f4a07f',
+    defs: grad('in', '#fffbea', '#ffd76a'),
+    body: `<circle cx="29" cy="36" r="11" fill="url(#in)" ${S} stroke-width="4"/><circle cx="71" cy="35" r="11" fill="url(#in)" ${S} stroke-width="4"/>
+<circle cx="42" cy="26" r="12" fill="url(#in)" ${S} stroke-width="4"/><circle cx="58" cy="25" r="12" fill="url(#in)" ${S} stroke-width="4"/>
+<circle cx="50" cy="37" r="11" fill="url(#in)" ${S} stroke-width="4"/>
+<circle cx="38" cy="21" r="3" fill="#ffffff"/><circle cx="54" cy="20" r="3" fill="#ffffff"/>
+<path d="M20 44 H80 L72 92 H28 Z" fill="#fff8e7"/>
+<path d="M20 44 H32 L36.8 92 H28 Z M44 44 H56 L54.4 92 H45.6 Z M68 44 H80 L72 92 H63.2 Z" fill="#e8483b"/>
+<path d="M20 44 H80 L72 92 H28 Z" fill="none" ${S} stroke-width="5"/>
+<rect x="15" y="40" width="70" height="10" rx="5" fill="#e8483b" ${S} stroke-width="4.5"/>
+<path d="M27 58 L30 82" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="86" cy="15" r="6" fill="url(#in)" ${S} stroke-width="3"/>
+<path d="M12 8 L14 14 L20 16 L14 18 L12 24 L10 18 L4 16 L10 14 Z" fill="#5EDAAF" ${S} stroke-width="2.5"/>`,
+  },
   dino: {
     color: '#2e9e57',
     defs: grad('ik', '#a7eea0', '#2e9e57'),

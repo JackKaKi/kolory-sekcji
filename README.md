@@ -3,7 +3,7 @@
 Mod do aplikacji Claude (karta Code, macOS), który pozwala od razu poznać, w jakim projekcie jesteś. Każda sekcja paska bocznego (albo folder sesji) może dostać:
 
 - **własny kolor tła**, czyli cały motyw sesji zabarwiony na kolor sekcji, w trybie jasnym i ciemnym,
-- **ikonkę w tle**: blade ikonki sekcji, większe i mniejsze, rozsypane po tle rozmowy (pad, serce, kryształ, ryba, laptop, kłódka, slime, dino, kredki).
+- **ikonkę w tle**: blade ikonki sekcji, większe i mniejsze, rozsypane po tle rozmowy (pad, serce, kryształ, ryba, laptop, kłódka, slime, dino, kredki, popcorn).
 
 Sesje poboczne dziedziczą sekcję po sesji, która je uruchomiła. Ustawienia są sprawdzane co 30 sekund, więc zmiana pliku działa bez restartu.
 
@@ -33,7 +33,7 @@ Skopiuj `kolory.przyklad.json` do `~/.claude/kolory-sekcji.json` i wpisz swoje s
 
 - `sekcje`: nazwa sekcji dokładnie jak w pasku bocznym → `"#rrggbb"` albo `{ "akcent": "#rrggbb", "tlo": "#rrggbb", "mocniej": 1–2 }` (`tlo` nadaje odcień tłu, `mocniej` mocniej je barwi),
 - `foldery`: ścieżka folderu sesji → kolor (sekcja ma pierwszeństwo przed folderem),
-- `odznaki`: nazwa sekcji albo ścieżka folderu → ikona w tle: `pad`, `serce`, `krysztal`, `ryba`, `laptop`, `klodka`, `slime`, `dino`, `kredki`.
+- `odznaki`: nazwa sekcji albo ścieżka folderu → ikona w tle: `pad`, `serce`, `krysztal`, `ryba`, `laptop`, `klodka`, `slime`, `dino`, `kredki`, `popcorn`.
 
 Sekcja bez wpisu ma zwykły motyw aplikacji.
 
